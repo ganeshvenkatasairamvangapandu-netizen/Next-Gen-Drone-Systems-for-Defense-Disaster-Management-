@@ -1,0 +1,2 @@
+# Next-Gen-Drone-Systems-for-Defense-Disaster-Management-
+The Aerial Humanoid Response System (AHRS) is an AI-powered drone for defense and disaster management. It uses object detection, thermal imaging, and autonomous navigation to operate in high-risk environments. With robotic manipulation and secure communication, it enables real-time decision-making, rescue support, and efficient mission execution.
